@@ -14,20 +14,23 @@
 <img height="30px" src="https://cdn.svgporn.com/logos/postman-icon.svg">
 <img height="30px" src="https://cdn.svgporn.com/logos/mongodb.svg">
 
-## Skills 🎆
-* Back-End Development
-* REST APIs creation
-* Architectures REST, Hexagonal, Clean Architecture, MVC, Monolith and Microservices
-* Experience with STORAGE/CACHE (MongoDB, Postgresql, Redis, Sql Server)
+## Highlights 🎆
+* Senior Software Engineering | Java Specialist
+* Java, Spring Boot, REST & Cloud
+* Hexagonal, MVC, Microservices, Monolith and Clean Architectures
+* Relational and Non-Relational Databases
 
-## Experiences 📕
-* 11+ years: JAVA, GIT
-* 9+ years: REST, SCRUM
-* 8+ years: AZURE, CI/CD, DOCKER
-* 7+ years: POSTGRESQL, SPRING, MAVEN, JUNIT
-* 5+ years: DDD, JPA, HIBERNATE, MONGODB, KAFKA, CODE REVIEW
-* 3+ years: JDBC, MVC, FLYWAY
-* 2+ years: SQL SERVER, SAAS, CQRS, KUBERNETES, GRAGLE, RABBITMQ
+## Skills 📕
+* TECHNOLOGIES       Java (8, 11, 14, 17, 21), Spring Framework, Jakarta, Java EE
+* CLOUD              Azure, CI/CD, Docker
+* STORAGE            Relational and Non-Relational (Postgres, Mongo, Redis, Sql Server, Flyway, JPA, Hibernate, JDBC)
+* ARCHITECTURES      Hexagonal, Microservices, Clean, MVC, Monolith, SaaS, CQRS, DDD
+* API                REST, Swagger
+* QUEUES             Kafka, RabbitMQ
+* AGILE              Scrum, Kanbam
+* VERSIONING         Git, Github Actions, Bitbucket
+* DEPENDENCIES       Maven, Gradle
+* OTHER              Code Review, Menthoring
       
 ## Contact
 * [![Gmail Badge](https://img.shields.io/badge/-caiohamc@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:sakshamtaneja7861@gmail.com)](mailto:caiohamc@gmail.com)
