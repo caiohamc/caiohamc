@@ -3,15 +3,10 @@
 <span><img height="30px" src="https://cdn.svgporn.com/logos/java.svg">
 <img height="30px" src="https://cdn.svgporn.com/logos/spring.svg">
 <img height="27px" src="https://cdn.svgporn.com/logos/maven.svg">
-<img height="35px" src="https://cdn.svgporn.com/logos/hibernate.svg">
-<img height="30px" src="https://cdn.svgporn.com/logos/intellij-idea.svg">
 <img height="37px" src="https://cdn.svgporn.com/logos/postgresql.svg">
 
-<span><img height="35px" src="https://cdn.svgporn.com/logos/git.svg">
-<img height="27px" src="https://cdn.svgporn.com/logos/docker.svg">
-<img height="32px" src="https://cdn.svgporn.com/logos/kubernetes.svg">
+<span><img height="27px" src="https://cdn.svgporn.com/logos/docker.svg">
 <img height="27px" src="https://cdn.svgporn.com/logos/rabbitmq.svg">
-<img height="30px" src="https://cdn.svgporn.com/logos/postman-icon.svg">
 <img height="30px" src="https://cdn.svgporn.com/logos/mongodb.svg">
 
 ## Highlights 🎆
