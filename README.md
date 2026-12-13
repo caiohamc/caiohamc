@@ -1,9 +1,9 @@
 # Caio Henrique de Albuquerque Machado Costa 
 
 <span>
-<img height="30px" src="https://cdn.svgporn.com/logos/spring.svg">
+
 <img height="27px" src="https://cdn.svgporn.com/logos/maven.svg">
-<img height="37px" src="https://cdn.svgporn.com/logos/postgresql.svg">
+
 
 <span><img height="27px" src="https://cdn.svgporn.com/logos/docker.svg">
 <img height="27px" src="https://cdn.svgporn.com/logos/rabbitmq.svg">
@@ -31,3 +31,7 @@
 * [![Gmail Badge](https://img.shields.io/badge/-caiohamc@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:sakshamtaneja7861@gmail.com)](mailto:caiohamc@gmail.com)
 
 <img height="30px" src="https://cdn.svgporn.com/logos/java.svg">
+
+<img height="30px" src="https://cdn.svgporn.com/logos/spring.svg">
+
+<img height="37px" src="https://cdn.svgporn.com/logos/postgresql.svg">
